@@ -1,0 +1,25 @@
+{
+  "id": "lily--lavender--idle",
+  "source": "assets/source/lily/lily--lavender--idle--chroma.png",
+  "source_sha256": "7e4d92eae8ed833e8bd00f8092c50ade16ee2eee394ef4ba08fd9204dec5ae87",
+  "png": {
+    "path": "/assets/characters/lily--lavender--idle.png",
+    "bytes": 103183,
+    "sha256": "c2b3c1f7534e110f9a52049e74fe023eb4b80b0c62714fd78175c39161cc7ecf"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--lavender--idle.webp",
+    "bytes": 84774,
+    "sha256": "3882bca6d31fb008154bc58c1fb6df7102cd18e3130ec9f5b89a481c768c31e8"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8049,
+    "opaque_ratio": 0.1819,
+    "green_spill_pixels": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lily--rose--happy",
+  "source": "assets/source/lily/lily--rose--happy--chroma.png",
+  "source_sha256": "262992df515b99ba598701279d074a15b468aa72d7b281fe2aaa8425efd5dfa0",
+  "png": {
+    "path": "/assets/characters/lily--rose--happy.png",
+    "bytes": 89546,
+    "sha256": "c84678a1a437bb7ae5db55f5e39cba99f7ea3eb0c79f952249d54784ae9dbb39"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--rose--happy.webp",
+    "bytes": 66638,
+    "sha256": "876c390d728d65e9de990809c00cfaef830fd6f425edaf5543a6cde8c9ed54d0"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8257,
+    "opaque_ratio": 0.1642,
+    "green_spill_pixels": 0
+  }
+}

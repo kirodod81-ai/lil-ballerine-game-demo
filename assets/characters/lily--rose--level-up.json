@@ -1,0 +1,25 @@
+{
+  "id": "lily--rose--level-up",
+  "source": "assets/source/lily/lily--rose--level-up--chroma.png",
+  "source_sha256": "1872be0e0124b0b08395f9a54845002dcfa430f334451b94eee406bf8335d05c",
+  "png": {
+    "path": "/assets/characters/lily--rose--level-up.png",
+    "bytes": 104098,
+    "sha256": "ada482829e27c853e29db86e0022d37e1e285c3aa681677c84a4f16574269a50"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--rose--level-up.webp",
+    "bytes": 80114,
+    "sha256": "8a517fa4b4ae0b84c5f318216c35779ec9f2c9df86099ec2559a483b59551b99"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8055,
+    "opaque_ratio": 0.1839,
+    "green_spill_pixels": 0
+  }
+}

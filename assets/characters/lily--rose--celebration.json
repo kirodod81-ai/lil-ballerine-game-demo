@@ -1,0 +1,25 @@
+{
+  "id": "lily--rose--celebration",
+  "source": "assets/source/lily/lily--rose--celebration--chroma.png",
+  "source_sha256": "7cc0381fb7a9d876bad11e9fe337072f72fc3929819cf34f44d8f8be36b66ce9",
+  "png": {
+    "path": "/assets/characters/lily--rose--celebration.png",
+    "bytes": 106318,
+    "sha256": "bc6127a7f259998c5caa216f352b313c872ea39aa4c55145454a8d5c547ac67a"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--rose--celebration.webp",
+    "bytes": 82944,
+    "sha256": "771e9b3288bba90be010d4d0a9a39915ce59773b7c67a0b2d5b1db7f84a6cd58"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.7989,
+    "opaque_ratio": 0.1867,
+    "green_spill_pixels": 0
+  }
+}

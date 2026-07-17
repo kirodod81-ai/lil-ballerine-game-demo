@@ -1,0 +1,25 @@
+{
+  "id": "lily--starlight--idle",
+  "source": "assets/source/lily/lily--starlight--idle--chroma.png",
+  "source_sha256": "2371800e2fa06653bfe643bd285ab21b84d65b13ca089d52267c6c3a94a15a40",
+  "png": {
+    "path": "/assets/characters/lily--starlight--idle.png",
+    "bytes": 112070,
+    "sha256": "17d6d6f014fe7fe20de9bdd40b0905fd19e12c35856c71cbb3bcdbd550fdcf06"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--starlight--idle.webp",
+    "bytes": 80964,
+    "sha256": "98d41effdc040c3bc4694da403b3d9939daea2a293c57ed739bd857a54afb5b5"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8046,
+    "opaque_ratio": 0.1815,
+    "green_spill_pixels": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lily--rose--dance",
+  "source": "assets/source/lily/lily--rose--dance--chroma.png",
+  "source_sha256": "c2ca4abb46d4e6e8f8b8a2fb506637360f3c3ed42fdc0198c8f4eeb49b4bb26a",
+  "png": {
+    "path": "/assets/characters/lily--rose--dance.png",
+    "bytes": 90269,
+    "sha256": "852c52ca60fef64b7449215dca46a7531541db692c4677a6f639605da19964ab"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--rose--dance.webp",
+    "bytes": 73880,
+    "sha256": "77e08e354201ccd091bb8fc86b1d140008e03c48cbbe86b5098280a7fec0ebd7"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8281,
+    "opaque_ratio": 0.1584,
+    "green_spill_pixels": 0
+  }
+}

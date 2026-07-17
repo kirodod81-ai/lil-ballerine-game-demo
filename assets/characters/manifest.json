@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "lily--lavender--idle",
+      "source": "assets/source/lily/lily--lavender--idle--chroma.png",
+      "source_sha256": "7e4d92eae8ed833e8bd00f8092c50ade16ee2eee394ef4ba08fd9204dec5ae87",
+      "png": {
+        "path": "/assets/characters/lily--lavender--idle.png",
+        "bytes": 103183,
+        "sha256": "c2b3c1f7534e110f9a52049e74fe023eb4b80b0c62714fd78175c39161cc7ecf"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--lavender--idle.webp",
+        "bytes": 84774,
+        "sha256": "3882bca6d31fb008154bc58c1fb6df7102cd18e3130ec9f5b89a481c768c31e8"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8049,
+        "opaque_ratio": 0.1819,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--rose--celebration",
+      "source": "assets/source/lily/lily--rose--celebration--chroma.png",
+      "source_sha256": "7cc0381fb7a9d876bad11e9fe337072f72fc3929819cf34f44d8f8be36b66ce9",
+      "png": {
+        "path": "/assets/characters/lily--rose--celebration.png",
+        "bytes": 106318,
+        "sha256": "bc6127a7f259998c5caa216f352b313c872ea39aa4c55145454a8d5c547ac67a"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--rose--celebration.webp",
+        "bytes": 82944,
+        "sha256": "771e9b3288bba90be010d4d0a9a39915ce59773b7c67a0b2d5b1db7f84a6cd58"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.7989,
+        "opaque_ratio": 0.1867,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--rose--dance",
+      "source": "assets/source/lily/lily--rose--dance--chroma.png",
+      "source_sha256": "c2ca4abb46d4e6e8f8b8a2fb506637360f3c3ed42fdc0198c8f4eeb49b4bb26a",
+      "png": {
+        "path": "/assets/characters/lily--rose--dance.png",
+        "bytes": 90269,
+        "sha256": "852c52ca60fef64b7449215dca46a7531541db692c4677a6f639605da19964ab"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--rose--dance.webp",
+        "bytes": 73880,
+        "sha256": "77e08e354201ccd091bb8fc86b1d140008e03c48cbbe86b5098280a7fec0ebd7"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8281,
+        "opaque_ratio": 0.1584,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--rose--happy",
+      "source": "assets/source/lily/lily--rose--happy--chroma.png",
+      "source_sha256": "262992df515b99ba598701279d074a15b468aa72d7b281fe2aaa8425efd5dfa0",
+      "png": {
+        "path": "/assets/characters/lily--rose--happy.png",
+        "bytes": 89546,
+        "sha256": "c84678a1a437bb7ae5db55f5e39cba99f7ea3eb0c79f952249d54784ae9dbb39"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--rose--happy.webp",
+        "bytes": 66638,
+        "sha256": "876c390d728d65e9de990809c00cfaef830fd6f425edaf5543a6cde8c9ed54d0"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8257,
+        "opaque_ratio": 0.1642,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--rose--idle",
+      "source": "assets/source/lily/lily--rose--idle--chroma.png",
+      "source_sha256": "1a84a6d2a427cf669e023c05f149081d314cb03bfce6af5e0a0507db48879da8",
+      "png": {
+        "path": "/assets/characters/lily--rose--idle.png",
+        "bytes": 101812,
+        "sha256": "5f754020247dd5ca58c83b5bbe621d7d7090eff91fd7787e0f542d0f8f6db286"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--rose--idle.webp",
+        "bytes": 79384,
+        "sha256": "db34a03f063b789d4aba078c11883bae507b07d25daa664be96a6288e1e36615"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8056,
+        "opaque_ratio": 0.1808,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--rose--level-up",
+      "source": "assets/source/lily/lily--rose--level-up--chroma.png",
+      "source_sha256": "1872be0e0124b0b08395f9a54845002dcfa430f334451b94eee406bf8335d05c",
+      "png": {
+        "path": "/assets/characters/lily--rose--level-up.png",
+        "bytes": 104098,
+        "sha256": "ada482829e27c853e29db86e0022d37e1e285c3aa681677c84a4f16574269a50"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--rose--level-up.webp",
+        "bytes": 80114,
+        "sha256": "8a517fa4b4ae0b84c5f318216c35779ec9f2c9df86099ec2559a483b59551b99"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8055,
+        "opaque_ratio": 0.1839,
+        "green_spill_pixels": 0
+      }
+    },
+    {
+      "id": "lily--starlight--idle",
+      "source": "assets/source/lily/lily--starlight--idle--chroma.png",
+      "source_sha256": "2371800e2fa06653bfe643bd285ab21b84d65b13ca089d52267c6c3a94a15a40",
+      "png": {
+        "path": "/assets/characters/lily--starlight--idle.png",
+        "bytes": 112070,
+        "sha256": "17d6d6f014fe7fe20de9bdd40b0905fd19e12c35856c71cbb3bcdbd550fdcf06"
+      },
+      "webp": {
+        "path": "/assets/characters/lily--starlight--idle.webp",
+        "bytes": 80964,
+        "sha256": "98d41effdc040c3bc4694da403b3d9939daea2a293c57ed739bd857a54afb5b5"
+      },
+      "width": 768,
+      "height": 1152,
+      "alpha": {
+        "width": 768,
+        "height": 1152,
+        "corners_transparent": true,
+        "transparent_ratio": 0.8046,
+        "opaque_ratio": 0.1815,
+        "green_spill_pixels": 0
+      }
+    }
+  ]
+}

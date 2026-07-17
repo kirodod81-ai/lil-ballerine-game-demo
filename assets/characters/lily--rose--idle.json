@@ -1,0 +1,25 @@
+{
+  "id": "lily--rose--idle",
+  "source": "assets/source/lily/lily--rose--idle--chroma.png",
+  "source_sha256": "1a84a6d2a427cf669e023c05f149081d314cb03bfce6af5e0a0507db48879da8",
+  "png": {
+    "path": "/assets/characters/lily--rose--idle.png",
+    "bytes": 101812,
+    "sha256": "5f754020247dd5ca58c83b5bbe621d7d7090eff91fd7787e0f542d0f8f6db286"
+  },
+  "webp": {
+    "path": "/assets/characters/lily--rose--idle.webp",
+    "bytes": 79384,
+    "sha256": "db34a03f063b789d4aba078c11883bae507b07d25daa664be96a6288e1e36615"
+  },
+  "width": 768,
+  "height": 1152,
+  "alpha": {
+    "width": 768,
+    "height": 1152,
+    "corners_transparent": true,
+    "transparent_ratio": 0.8056,
+    "opaque_ratio": 0.1808,
+    "green_spill_pixels": 0
+  }
+}
